@@ -1,16 +1,33 @@
-## Hi there 👋
+# 👋 Hi, I'm Nathan Weintraub
 
-<!--
-**n-weintraub/n-weintraub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Cybersecurity | Artificial Intelligence | Software Development
 
-Here are some ideas to get you started:
+> McKendree University · Class of 2027
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a senior double majoring in Cyber Security and Artificial Intelligence with an interest in building secure, practical software solutions.
+
+I enjoy exploring emerging technologies, solving real-world problems and turning ideas into functional applications.
+
+---
+
+## 🚀 About Me
+
+- 🎓 Pursuing a double major in Cyber Security and Artificial Intelligence
+- 🤽 NCAA Division II Water Polo Athlete
+- 🔐 Currently preparing for CompTIA Security+
+- 💻 Developing [CampusConnect](https://github.com/n-weintraub/campus-connect), my senior capstone project
+- 🤖 Exploring AI integration and intelligent automation
+- 🎨 Background in freelance graphic design
+- 💼 Seeking internships and entry-level technical opportunities
+
+---
+
+## 🛠️ Tech Stack
+
+[![My Skills](https://skillicons.dev/icons?i=python,cpp,js,html,css,supabase,git,github,vscode,ps,ai)](https://skillicons.dev)
+
+---
+
+## 📫 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nathan-weintraub-32b31428a)
